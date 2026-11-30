@@ -3,19 +3,19 @@ const MAPS_URL =
 
 const offers = [
   {
-    label: "Soft Opening Special",
-    title: "30% OFF Dry Cleaning",
+    label: "New Customer Special",
+    title: "20% OFF Dry Cleaning",
     description:
-      "Enjoy 30% off your first dry cleaning order.",
+      "Enjoy 20% off your first dry cleaning order.",
     details: ["First time only", "Dry cleaning only", "Limited time offer"],
     primaryButton: "Call to Ask",
     secondaryButton: "Get Directions",
   },
   {
   label: "Household Item Special",
-  title: "20% OFF Household Items",
+  title: "10% OFF Household Items",
   description:
-    "Save 20% on eligible household item cleaning for a limited time.",
+    "Save 10% on eligible household item cleaning for a limited time.",
   details: [
     "Eligible household items only",
     "Comforters, blankets, linens, and more",
@@ -39,9 +39,9 @@ const offers = [
   },
   {
     label: "Pickup & Delivery",
-    title: "$20 OFF Your First Pickup Order",
+    title: "$10 OFF Your First Pickup Order",
     description:
-      "Try our pickup and delivery service and get $20 off your first order of $50 or more.",
+      "Try our pickup and delivery service and get $10 off your first order of $50 or more.",
     details: [
       "First pickup order only",
       "$50 minimum order",

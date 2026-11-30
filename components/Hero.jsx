@@ -9,7 +9,7 @@ export default function Hero() {
       <div className="mx-auto grid max-w-7xl items-center gap-12 md:grid-cols-2">
         <div>
           <p className="mb-5 inline-block rounded-full border border-[#C8A85A] bg-white px-4 py-2 text-sm font-medium text-[#8B7A45]">
-            Soft Opening • 30% off Dry Cleaning
+            New Customer Special • 20% off Dry Cleaning
           </p>
 
           <h2 className="max-w-xl text-5xl font-semibold leading-tight tracking-tight md:text-6xl">
@@ -50,7 +50,7 @@ export default function Hero() {
         <div className="rounded-[2rem] border border-[#D7C9A3] bg-white p-3 shadow-lg">
           <div className="relative h-[360px] overflow-hidden rounded-[1.5rem] md:h-[460px]">
             <Image
-              src="/new_sign.JPEG"
+              src="/new_sign_1.JPEG"
               alt="Echo Cleaners storefront in Trabuco Canyon"
               fill
               priority

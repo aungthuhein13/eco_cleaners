@@ -28,9 +28,9 @@ export default function HouseholdItemsPage() {
       <PagePromoPopup
         storageKey="ecoHouseholdItemsPopupSeen"
         label="Household Item Special"
-        title="20% OFF"
+        title="10% OFF"
         subtitle="Household Item Cleaning"
-        details="Save 20% on eligible household items, including comforters, blankets, bedspreads, linens, and tablecloths. Limited time offer."
+        details="Save 10% on eligible household items, including comforters, blankets, bedspreads, linens, and tablecloths. Limited time offer."
         primaryButton="Call to Ask"
         primaryHref="tel:9496284555"
         secondaryButton="Get Directions"

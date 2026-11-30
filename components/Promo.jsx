@@ -6,11 +6,11 @@ export default function Promo() {
     <section id="special" className="px-6 py-8">
       <div className="mx-auto max-w-7xl rounded-[2rem] bg-[#173B2F] p-8 text-white shadow-xl md:p-12">
         <p className="text-sm font-semibold uppercase tracking-[0.25em] text-[#D7C9A3]">
-          Soft Opening Special
+          New Customer Special
         </p>
 
         <h2 className="mt-4 text-4xl font-semibold md:text-5xl">
-          30% off dry cleaning
+          20% off dry cleaning
         </h2>
 
         <p className="mt-4 max-w-2xl text-lg leading-8 text-white/80">

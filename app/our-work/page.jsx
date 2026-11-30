@@ -136,7 +136,7 @@ export default function OurWorkPage() {
           <div className="rounded-[2rem] border border-[#D7C9A3] bg-white p-3 shadow-lg">
             <div className="relative h-[420px] overflow-hidden rounded-[1.5rem] md:h-[520px]">
               <Image
-                src="/our-work/finished-garments.png"
+                src="/our-work/six_months.jpeg"
                 alt="Finished garments prepared at Echo Cleaners"
                 fill
                 priority

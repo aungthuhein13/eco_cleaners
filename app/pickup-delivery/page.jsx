@@ -92,9 +92,9 @@ export default function PickupDeliveryPage() {
       <PagePromoPopup
       storageKey="ecoPickupDeliveryPopupSeen"
       label="First Pickup Offer"
-      title="$20 OFF"
+      title="$10 OFF"
       subtitle="Your First Pickup Order"
-      details="Get $20 off your first pickup and delivery order of $50 or more. First-time pickup customers only. Limited time offer."
+      details="Get $10 off your first pickup and delivery order of $50 or more. First-time pickup customers only. Limited time offer."
       primaryButton="Schedule Pickup"
       primaryHref={PICKUP_TEXT_URL}
       secondaryButton="Call Now"
@@ -124,7 +124,7 @@ export default function PickupDeliveryPage() {
               </p>
 
               <h2 className="mt-2 text-3xl font-semibold">
-                $20 off your first order of $50+
+                $10 off your first order of $50+
               </h2>
 
               <p className="mt-2 leading-7 text-[#4B6359]">

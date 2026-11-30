@@ -35,13 +35,13 @@ export default function PromoPopup() {
         </button>
 
         <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#8B7A45]">
-          Soft Opening Special
+          New Customer Special
         </p>
 
         <div className="mx-auto mt-5 h-px w-20 bg-[#C8A85A]" />
 
         <h2 className="mt-6 text-6xl font-extrabold tracking-tight text-[#173B2F] sm:text-7xl">
-          30% OFF
+          20% OFF
         </h2>
 
         <p className="mt-2 text-2xl font-semibold text-[#173B2F]">

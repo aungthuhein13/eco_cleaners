@@ -30,8 +30,8 @@ export default function DryCleaningPage() {
     <main className="min-h-screen bg-[#F8F7F2] pb-24 text-[#173B2F] md:pb-0">
       <PagePromoPopup
         storageKey="ecoDryCleaningPopupSeen"
-        label="Soft Opening Special"
-        title="30% OFF"
+        label="New Customer Special"
+        title="20% OFF"
         subtitle="Dry Cleaning"
         details="Your First Order • Dry cleaning only • Limited time"
         primaryButton="Call to Claim Offer"
