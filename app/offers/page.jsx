@@ -87,7 +87,7 @@ export default function OffersPage() {
               service availability.
             </p>
 
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-auto flex flex-col gap-3 pt-8 sm:flex-row">
               <a
                 href="tel:9496284555"
                 className="rounded-full bg-[#173B2F] px-7 py-4 text-center font-semibold text-white hover:bg-[#245646]"
@@ -113,7 +113,7 @@ export default function OffersPage() {
           {offers.map((offer) => (
             <div
               key={offer.title}
-              className="rounded-[2rem] border border-[#D7C9A3] bg-white p-8 shadow-sm md:p-10"
+              className="flex h-full flex-col rounded-[2rem] border border-[#D7C9A3] bg-white p-8 shadow-sm md:p-10"
             >
               <p className="text-sm font-semibold uppercase tracking-[0.25em] text-[#8B7A45]">
                 {offer.label}
@@ -131,15 +131,18 @@ export default function OffersPage() {
                 {offer.details.map((detail) => (
                   <div
                     key={detail}
-                    className="flex items-start gap-3 rounded-2xl bg-[#F8F7F2] px-4 py-3 text-[#4B6359]"
-                  >
-                    <span className="mt-1 h-2 w-2 rounded-full bg-[#8B7A45]" />
-                    <span>{detail}</span>
+                    className="flex items-center gap-3 rounded-2xl bg-[#F8F7F2] px-4 py-3"
+                    >
+                      <span className="h-2 w-2 shrink-0 rounded-full bg-[#8B7A45]" />
+
+                      <span className="leading-6 text-[#4B6359]">
+                        {detail}
+                      </span>
                   </div>
                 ))}
               </div>
 
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <div className="mt-auto flex flex-col gap-3 pt-8 sm:flex-row">
                 <a
                   href="tel:9496284555"
                   className="rounded-full bg-[#173B2F] px-7 py-4 text-center font-semibold text-white hover:bg-[#245646]"
